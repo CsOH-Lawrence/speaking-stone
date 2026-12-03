@@ -1,0 +1,10 @@
+/build/
+__pycache__/
+*.py[cod]
+*.exe
+*.obj
+*.gcode
+*.gcode.*
+*.mp3
+*.wav
+*.flac
